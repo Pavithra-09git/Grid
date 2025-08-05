@@ -12,7 +12,7 @@ body{
    
    margin: 0 auto;
    justify-content: center;
-  gap: 20px;
+  gap: 15px;
 }
 
 
@@ -22,7 +22,7 @@ body{
  width: 100%;
   background-size: cover;
   background-position: center;
-  margin: 10px;
+ 
   transform: scale(1);
  
 }
@@ -108,7 +108,7 @@ body{
          grid-template-rows: 100px 100px;
          grid-template-rows: 200px;
     grid-auto-rows: 100px  ;
-    gap: 10px; 
+   
         
     }
     /* .img2{
@@ -117,6 +117,7 @@ body{
     */
  .img15,.img14,.img13,.img4,.img2,.img3,.img5,.img6,.img7,.img8,.img9,.img10,.img12,.img11{
     grid-row: span 3;
+   
  }
 
 
